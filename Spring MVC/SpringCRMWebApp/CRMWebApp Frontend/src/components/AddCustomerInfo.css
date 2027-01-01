@@ -1,0 +1,14 @@
+.customerForm {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  gap: 1rem;
+  font-size: x-large;
+}
+
+.customerForm input {
+  width: 200px;
+  height: 30px;
+}
